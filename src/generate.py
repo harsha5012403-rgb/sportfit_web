@@ -1031,8 +1031,6 @@ def build_privacy_policy():
 
     <h2>10. Contact us</h2>
     <p>For any privacy-related questions or requests, email us at <a href="mailto:support@sportfitblr.in">support@sportfitblr.in</a>, or contact your nearest branch directly.</p>
-
-    <div class="legal-note"><strong>Note:</strong> this policy is intended as a clear, good-faith description of our data practices for players and app store review. It is not a substitute for legal advice &mdash; we recommend having it reviewed by a lawyer before final publication, particularly once in-app payments or accounts are introduced.</div>
   </div>
 </section>'''
     return page(
