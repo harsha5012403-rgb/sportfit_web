@@ -1014,6 +1014,9 @@ def build_privacy_policy():
     <h2>5. Children&rsquo;s data</h2>
     <p>Our coaching programs include batches for children. Where a child is enrolled in coaching, we collect contact information from a parent or guardian, and use it solely to coordinate that coaching program.</p>
 
+    <h2>Sportfit Coach / Trainer App</h2>
+    <p>The Sportfit Coach app is an operations tool provided for authorised adult academy staff. For coach accounts, we process name, email, phone number, and authentication tokens. The app processes athlete data (such as attendance and coaching remarks) purely on behalf of the academy. The Coach app is not offered to children. Data collected via the Coach app is encrypted in transit and stored securely on Google Cloud for academy operations. Coach accounts can be deleted within the app's Profile section or by contacting support.</p>
+
     <h2>6. Cookies &amp; tracking</h2>
     <p>Our website does not currently use cookies, analytics scripts, or third-party tracking. If this changes in the future, we will update this policy accordingly.</p>
 
@@ -1128,6 +1131,14 @@ def build_account_deletion():
 
     <h2>Once the Sportfit App launches</h2>
     <p>When the Sportfit App becomes available, you&rsquo;ll be able to request account deletion directly from within the app, under <strong>Settings &rarr; Account &rarr; Delete Account</strong>. This will remove your profile, booking history, and any saved preferences from our systems, in line with our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+
+    <h2>Delete a Sportfit Coach / Trainer Account</h2>
+    <p>If you are an authorised academy coach or staff member using the Sportfit Coach app, you have two ways to delete your account:</p>
+    <ul>
+      <li><strong>Inside the app:</strong> Open the app, navigate to <strong>Profile &amp; account</strong>, and select <strong>Delete my account permanently</strong>. Review the explanation and confirm.</li>
+      <li><strong>By request:</strong> If you cannot access the app, submit a deletion request through our <a href="/app-support.html">support page</a> using your registered staff email address. We may verify your identity and academy association before deletion.</li>
+    </ul>
+    <p><strong>What is removed:</strong> Deleting a coach account removes your login credentials, contact details, profile text, and notification tokens. Operational records (like attendance logs and broadcasts you created) may be retained in anonymised form for academy operations, safety, and legal compliance.</p>
 
     <h2>What gets deleted</h2>
     <ul>
