@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "site",
+  "rewrites": [
+    { "source": "/site/(.*)", "destination": "/$1" },
+    { "source": "/account-deletion", "destination": "/account-deletion.html" },
+    { "source": "/privacy-policy", "destination": "/privacy-policy.html" },
+    { "source": "/terms-and-conditions", "destination": "/terms-and-conditions.html" },
+    { "source": "/app-support", "destination": "/app-support.html" },
+    { "source": "/ecc", "destination": "/ecc.html" },
+    { "source": "/itpl", "destination": "/itpl.html" },
+    { "source": "/whitefield", "destination": "/whitefield.html" },
+    { "source": "/jpnagar", "destination": "/jpnagar.html" },
+    { "source": "/kundalahalli", "destination": "/kundalahalli.html" },
+    { "source": "/ramamurthynagar", "destination": "/ramamurthynagar.html" }
+  ]
+}
