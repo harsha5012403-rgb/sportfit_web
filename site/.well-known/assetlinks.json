@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.sportfitblr.in",
+      "sha256_cert_fingerprints": [
+        "A4:7E:C9:17:4D:91:3F:ED:1A:92:EB:C9:C8:4E:AF:82:6F:45:C5:68:87:2C:18:1E:F6:E0:EE:3E:42:31:88:C7",
+        "6A:80:7C:FF:FC:F6:28:1F:24:F5:F0:53:92:EE:34:D2:C0:03:A6:45:35:1F:3E:13:44:4A:41:6D:21:D2:4F:1B",
+        "69:9D:AC:B5:43:6B:91:24:1C:FE:F2:4B:FE:60:8C:5C:80:13:23:5F:D7:F6:4C:1A:E1:EB:34:60:CD:F0:54:7F"
+      ]
+    }
+  }
+]

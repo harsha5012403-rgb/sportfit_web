@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "5XF422M47X.com.sportfitblr.in.user"
+        ],
+        "components": [
+          {
+            "/": "/games/*",
+            "comment": "Hosted game share links"
+          }
+        ]
+      }
+    ]
+  }
+}
